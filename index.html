@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f3">
+  <meta name="description" content="Personal fitness coaching with Rakshith. Find a training plan that fits your goals and your life.">
+  <title>Rakshith | Personal Fitness Coach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f6f3;--ink:#171a17;--muted:#737971;--green:#60785b;--line:#e3e5df;--white:#fff;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-family:Manrope,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.06em}.logo span{color:var(--green)}nav{display:flex;align-items:center;gap:29px;font-size:12px;font-weight:600;color:#4f554e}nav a:hover{color:var(--green)}.nav-button,.button{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:12px 17px;border-radius:4px;font-size:12px;font-weight:700;transition:background .2s}.nav-button:hover,.button:hover{background:#4b6348}
+    .hero{display:grid;grid-template-columns:1.03fr .97fr;gap:58px;align-items:center;padding:76px 0 78px}.intro{padding:12px 0}.overline{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(50px,7.5vw,83px)/.99 Manrope,sans-serif;letter-spacing:-.075em;margin:17px 0 17px}h1 span{color:var(--green)}.intro p{max-width:430px;color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:25px}.actions{display:flex;align-items:center;gap:17px}.secondary{font-size:12px;font-weight:700;color:#444a43}.photo{height:430px;position:relative;background:#e0e4dd url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85') center/cover;border-radius:5px}.photo-note{position:absolute;bottom:16px;left:16px;padding:11px 14px;background:var(--white);font-size:11px;font-weight:700;border-radius:3px}.photo-note span{color:var(--green)}
+    .services{padding:58px 0 67px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:28px}.heading h2,.about h2,.contact h2{font:800 clamp(30px,4.3vw,43px)/1.08 Manrope,sans-serif;letter-spacing:-.06em;margin:8px 0 0}.heading>p{max-width:350px;color:var(--muted);font-size:12px;line-height:1.7;margin-bottom:2px}.service-list{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.service{padding:19px 16px;background:#fff;border:1px solid #edeee9;border-radius:4px}.service b{display:block;color:var(--green);font-size:11px;margin-bottom:15px}.service h3{font-size:13px;line-height:1.4;margin:0;font-weight:700}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;padding:76px 0}.about h2{margin-top:10px}.about-copy p{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 17px}.about-copy strong{color:var(--ink)}.contact{background:#e9ede7;padding:48px 0}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:31px;margin:7px 0 0}.contact-links{display:flex;align-items:center;gap:11px}.contact-links a{display:inline-flex;align-items:center;gap:9px;padding:13px 16px;border:1px solid #d4dbd1;background:#f7f8f5;border-radius:4px;font-size:12px;font-weight:700}.contact-links a:hover{border-color:var(--green);color:var(--green)}footer{padding:21px 0;color:#7a8078;font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center}.foot strong{color:var(--green);font-weight:700}
+    @media(max-width:760px){.hero{gap:30px;padding:55px 0}.photo{height:370px}.service-list{grid-template-columns:repeat(2,1fr)}.about{gap:35px}}
+    @media(max-width:560px){.wrap{width:calc(100% - 38px)}header{height:68px}nav{gap:0}nav a:not(.nav-button){display:none}.nav-button{padding:11px 13px}.hero{grid-template-columns:1fr;gap:27px;padding:48px 0 38px}.intro{padding:0}h1{font-size:63px}.intro p{font-size:14px}.photo{height:300px;order:2}.services{padding:42px 0 48px}.heading{display:block;margin-bottom:20px}.heading>p{margin:11px 0 0}.service-list{gap:9px}.service{padding:15px 12px;min-height:92px}.service b{margin-bottom:11px}.service h3{font-size:12px}.about{grid-template-columns:1fr;gap:17px;padding:48px 0}.contact{padding:34px 0}.contact-inner{align-items:flex-start;flex-direction:column}.contact h2{font-size:28px}.contact-links{width:100%;align-items:stretch;flex-direction:column}.contact-links a{justify-content:center}.foot{gap:10px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:350px){h1{font-size:55px}.service-list{grid-template-columns:1fr}.service{min-height:0}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#top">RAKSHITH<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#coaching">Coaching</a><a href="#about">About</a><a class="nav-button" href="#contact">Get in touch</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="intro"><div class="overline">Personal fitness coaching</div><h1>Feel stronger.<br><span>Live better.</span></h1><p>Simple, personal fitness coaching to help you build strength, stay consistent, and work towards your goals.</p><div class="actions"><a class="button" href="tel:6361065696">Book a session</a><a class="secondary" href="#coaching">Explore coaching ↓</a></div></div>
+      <div class="photo" role="img" aria-label="Modern fitness training space"><div class="photo-note"><span>01</span> &nbsp; TRAIN AT YOUR PACE</div></div>
+    </section>
+    <section class="services" id="coaching"><div class="wrap"><div class="heading"><div><div class="overline">How I can help</div><h2>Coaching for your goals</h2></div><p>Whether you're new to training or ready to take the next step, find support that works for you.</p></div>
+      <div class="service-list"><article class="service"><b>01</b><h3>Online fitness coaching</h3></article><article class="service"><b>02</b><h3>Fat loss &amp; weight loss</h3></article><article class="service"><b>03</b><h3>Muscle building &amp; weight gain</h3></article><article class="service"><b>04</b><h3>Strength training</h3></article><article class="service"><b>05</b><h3>1-on-1 personal training</h3></article><article class="service"><b>06</b><h3>Customized workout plans</h3></article><article class="service"><b>07</b><h3>Personalized nutrition guidance</h3></article><article class="service"><b>08</b><h3>Regular progress tracking</h3></article></div>
+    </div></section>
+    <section class="about wrap" id="about"><div><div class="overline">A little about coaching</div><h2>Start where<br>you are.</h2></div><div class="about-copy"><p><strong>All fitness levels are welcome.</strong> Your training should fit your goals and your everyday life.</p><p>We’ll work towards a clear plan, build steady habits, and track your progress as you go. Train smart, stay consistent, and take it one session at a time.</p></div></section>
+    <section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="overline">Ready to get started?</div><h2>Book your session today.</h2></div><div class="contact-links"><a href="tel:6361065696">☎ &nbsp;6361065696</a><a href="https://instagram.com/g_o_w_d_a_3" target="_blank" rel="noopener noreferrer">Instagram &nbsp;↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year">2026</span> Rakshith · Personal Fitness Coaching</span><strong>Train smart. Stay consistent.</strong></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
