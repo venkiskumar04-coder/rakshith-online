@@ -148,12 +148,12 @@
     .gallery-shot:first-child{grid-row:auto}
     .gallery-next{display:none}
     @media(max-width:600px){
-      .gallery-head-row{align-items:center}
-      .gallery-controls{gap:8px}
+      .gallery-head-row{display:block}
+      .gallery-controls{justify-content:flex-end;gap:8px;margin-top:14px}
       .gallery-control{width:42px;height:42px;font-size:20px}
       .gallery-viewport{margin-top:25px;margin-right:-19px}
       .gallery-grid{gap:12px}
-      .gallery-shot{flex-basis:calc(100vw - 84px);height:58svh;min-height:390px;max-height:620px}
+      .gallery-shot{flex-basis:calc(100vw - 105px);height:58svh;min-height:390px;max-height:620px}
       .gallery-shot img{object-fit:contain}
     }
   </style>
