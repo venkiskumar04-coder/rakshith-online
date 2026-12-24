@@ -132,6 +132,31 @@
   <style>
     @media(max-width:600px){.hero:after{background-size:cover;background-position:62% 54%}.hero h1{font-size:clamp(62px,15.5vw,82px);line-height:.88;letter-spacing:-.015em}.hero-inner{width:calc(100% - 38px)}}
   </style>
+  <style>
+    /* Keep the competition photo's full frame visible. */
+    .achievement-proof>img{height:auto;min-height:0;align-self:start;object-fit:contain;object-position:center;background:#17352f}
+    @media(max-width:600px){.achievement-proof>img{height:auto;max-height:none;object-fit:contain}}
+    .gallery-head-row{display:flex;align-items:end;justify-content:space-between;gap:20px}
+    .gallery-controls{display:flex;gap:12px;flex:0 0 auto}
+    .gallery-control{width:54px;height:54px;display:grid;place-items:center;border:1px solid #eee9dc55;border-radius:50%;background:transparent;color:#f4f0e6;font-size:25px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+    .gallery-control:hover{background:#c7aa72;border-color:#c7aa72;color:#102724}
+    .gallery-viewport{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin-top:37px}
+    .gallery-viewport::-webkit-scrollbar{display:none}
+    .gallery-grid{display:flex;gap:14px;width:max-content;margin-top:0;padding-right:2px}
+    .gallery-shot{flex:0 0 min(72vw,760px);height:min(67vh,650px);min-height:360px;scroll-snap-align:start}
+    .gallery-shot img{object-fit:contain;background:#0c1d1a}
+    .gallery-shot:first-child{grid-row:auto}
+    .gallery-next{display:none}
+    @media(max-width:600px){
+      .gallery-head-row{align-items:center}
+      .gallery-controls{gap:8px}
+      .gallery-control{width:42px;height:42px;font-size:20px}
+      .gallery-viewport{margin-top:25px;margin-right:-19px}
+      .gallery-grid{gap:12px}
+      .gallery-shot{flex-basis:calc(100vw - 84px);height:58svh;min-height:390px;max-height:620px}
+      .gallery-shot img{object-fit:contain}
+    }
+  </style>
   </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
@@ -154,7 +179,7 @@
       <article class="service"><div class="service-no">05 / FUEL WELL</div><h3>Nutrition guidance</h3><p>Personalized support to make nutrition fit your goals and routine.</p></article>
       <article class="service"><div class="service-no">06 / KEEP GOING</div><h3>Progress tracking</h3><p>Regular check-ins to review your progress and adjust your plan.</p></article>
     </div></div></section>
-    <section class="section gallery" id="gallery"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Training, progress, and more</div><h2 class="section-title">The work<br><span>in progress.</span></h2></div><p class="section-intro">Training and stage moments from Rakshith’s fitness journey.</p></div><div class="gallery-grid" aria-label="Rakshith fitness photo gallery"><figure class="gallery-shot"><img src="images/training-floor.jpg" alt="Rakshith posing in the gym" loading="lazy"><figcaption class="gallery-tag"><span>01</span> · Training</figcaption></figure><figure class="gallery-shot"><img src="images/hooded-pose.jpg" alt="Rakshith posing on the gym floor" loading="lazy"><figcaption class="gallery-tag"><span>02</span> · Focus</figcaption></figure><figure class="gallery-shot"><img src="images/gym-pose.jpg" alt="Rakshith flexing in the gym" loading="lazy"><figcaption class="gallery-tag"><span>03</span> · Strength</figcaption></figure><div class="gallery-next"><div><b>More photos</b><small>Space reserved for the next one</small></div></div></div><div class="gallery-note"><span>Rakshith · Fitness journey</span><span>Photos / 03</span></div></div></section>
+    <section class="section gallery" id="gallery"><div class="wrap"><div class="gallery-head-row"><div><div class="eyebrow">Training, progress, and more</div><h2 class="section-title">The work<br><span>in progress.</span></h2></div><div class="gallery-controls" aria-label="Gallery controls"><button class="gallery-control" type="button" data-gallery-direction="-1" aria-label="Previous photo">←</button><button class="gallery-control" type="button" data-gallery-direction="1" aria-label="Next photo">→</button></div></div><p class="section-intro">Training and stage moments from Rakshith’s fitness journey.</p><div class="gallery-viewport" aria-label="Rakshith fitness photo gallery"><div class="gallery-grid"><figure class="gallery-shot"><img src="images/training-floor.jpg" alt="Rakshith posing in the gym" loading="lazy"><figcaption class="gallery-tag"><span>01</span> · Training</figcaption></figure><figure class="gallery-shot"><img src="images/hooded-pose.jpg" alt="Rakshith posing on the gym floor" loading="lazy"><figcaption class="gallery-tag"><span>02</span> · Focus</figcaption></figure><figure class="gallery-shot"><img src="images/gym-pose.jpg" alt="Rakshith flexing in the gym" loading="lazy"><figcaption class="gallery-tag"><span>03</span> · Strength</figcaption></figure></div></div><div class="gallery-note"><span>Rakshith · Fitness journey</span><span>Photos / 03</span></div></div></section>
     <section class="plans" id="plans"><div class="wrap"><div class="eyebrow">Plans</div><h2 class="plans-title">Invest in <span>yourself.</span></h2><div class="plan-grid">
       <article class="plan-card"><div class="plan-kicker">3 months · Personal foundation</div><div class="plan-length"><strong>12</strong><span>weeks</span></div><ul class="plan-features"><li>Customized workout plan</li><li>Personalized nutrition guidance</li><li>Regular progress tracking</li><li>Training built around your goals</li></ul><a class="plan-action" href="#enquiry" data-plan="3 Months">Ask about this plan <span>→</span></a></article>
       <article class="plan-card featured"><div class="plan-kicker">6 months · Consistent progress</div><span class="plan-badge">Featured plan</span><div class="plan-length"><strong>24</strong><span>weeks</span></div><ul class="plan-features"><li>Everything in the 3-month plan</li><li>Ongoing workout plan updates</li><li>Regular progress reviews</li><li>Guidance as your goals evolve</li><li>Online coaching support</li></ul><a class="plan-action" href="#enquiry" data-plan="6 Months">Ask about this plan <span>→</span></a></article>
@@ -188,6 +213,8 @@
     addEventListener('scroll',updateScroll,{passive:true});updateScroll();
     menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu');menu.textContent=open?'×':'☰'});
     links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');menu.textContent='☰'}));
+    const galleryViewport=document.querySelector('.gallery-viewport');
+    document.querySelectorAll('[data-gallery-direction]').forEach(button=>button.addEventListener('click',()=>{const slide=galleryViewport.querySelector('.gallery-shot');const distance=slide.getBoundingClientRect().width+14;galleryViewport.scrollBy({left:Number(button.dataset.galleryDirection)*distance,behavior:'smooth'})}));
     const enquiryForm=document.getElementById('enquiry-form');
     document.querySelectorAll('[data-plan]').forEach(link=>link.addEventListener('click',()=>{enquiryForm.elements.plan.value=link.dataset.plan}));
     enquiryForm.addEventListener('submit',event=>{event.preventDefault();const data=new FormData(enquiryForm);const details=[['Name',data.get('name')],['Phone',data.get('phone')],['Gender',data.get('gender')],['Age',data.get('age')?`${data.get('age')} yrs`:'' ],['Height',data.get('height')?`${data.get('height')} cm`:'' ],['Weight',data.get('weight')?`${data.get('weight')} kg`:'' ],['Occupation',data.get('occupation')],['Goal',data.get('goal')],['Location',data.get('location')],['Plan',data.get('plan')]].filter(([,value])=>value).map(([label,value])=>`${label}: ${value}`);const message=`Hi Rakshith, I’d like to enquire about coaching.\n${details.join('\n')}`;window.open(`https://wa.me/919844248041?text=${encodeURIComponent(message)}`,'_blank','noopener');});
